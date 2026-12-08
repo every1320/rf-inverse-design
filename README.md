@@ -1,13 +1,18 @@
 # RF Inverse Design Lab
 
+[![Open the live dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rf-inverse-design.streamlit.app)
+
+**Live demo:** <https://rf-inverse-design.streamlit.app>. Enter a load impedance or a band-pass spec, and get verified
+matching networks or filters (component values or microstrip dimensions) with |S11|/|S21| plots, a Smith chart,
+Monte-Carlo yield, a .s2p download and a side-by-side comparison with conventional optimisers. No install needed.
+A sleeping app takes about 30 s to wake up.
+
+**Full write-up:** [RF Inverse Design Lab report (PDF, 9 pages)](docs/RF_Inverse_Design_Lab_Report.pdf).
+
 **Target in, circuit out.** A generative AI model turns an RF requirement (a load to match, or a band-pass
 specification) directly into component values or microstrip dimensions, from 1 to 40 GHz. Every design it proposes
 is verified by exact circuit simulation, and the AI is benchmarked against the conventional optimisers an RF
 engineer would otherwise use.
-
-Live demo: https://rf-inverse-design.streamlit.app (Streamlit Community Cloud, free tier)
-
-Full report (9 pages): [docs/RF_Inverse_Design_Lab_Report.pdf](docs/RF_Inverse_Design_Lab_Report.pdf)
 
 ![benchmark](figures/benchmark.png)
 
@@ -97,6 +102,9 @@ Yield means are paired: only targets where every method produced a passing desig
 pip install -r requirements.txt          # numpy, scipy, streamlit, plotly - no PyTorch needed
 streamlit run dashboard/app.py
 ```
+
+The dashboard is deployed at <https://rf-inverse-design.streamlit.app> (Streamlit Community Cloud, main file
+`dashboard/app.py`, Python 3.12, no secrets).
 
 Windows: unzip to `C:\rfml\rf-inverse-design`, then run the two lines above in that folder.
 
