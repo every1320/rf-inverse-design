@@ -1,0 +1,492 @@
+{
+ "topology": "match_lc_lp",
+ "paired_mean": {
+  "nm": 0.4645,
+  "de": 0.6704166666666667,
+  "ai_nominal": 0.5386249999999999,
+  "ai_margin": 0.6951250000000001,
+  "n_paired": 60
+ },
+ "records": [
+  {
+   "ai_nominal": 0.25,
+   "ai_margin": 0.845,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.175,
+   "nm": 0.365
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 0.1675,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.35,
+   "nm": 0.715
+  },
+  {
+   "ai_nominal": 0.365,
+   "ai_margin": 0.545,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.5975,
+   "nm": 0.5625
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 0.615,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.7875,
+   "nm": 0.765
+  },
+  {
+   "ai_nominal": 0.765,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.0
+  },
+  {
+   "ai_nominal": 0.29,
+   "ai_margin": 0.1475,
+   "margin_level": 0,
+   "ai_margin_sims": 63,
+   "de": 0.375,
+   "nm": 0.635
+  },
+  {
+   "ai_nominal": 0.8275,
+   "ai_margin": 0.8275,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.3325,
+   "nm": 0.5875
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.96,
+   "nm": 0.2425
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.995,
+   "nm": 1.0
+  },
+  {
+   "ai_nominal": 0.485,
+   "ai_margin": 0.6725,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.3975,
+   "nm": 0.24
+  },
+  {
+   "ai_nominal": 0.255,
+   "ai_margin": 0.3325,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.7725,
+   "nm": 0.6625
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.92,
+   "nm": 0.0275
+  },
+  {
+   "ai_nominal": 0.0825,
+   "ai_margin": 0.5625,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.9575
+  },
+  {
+   "ai_nominal": 0.06,
+   "ai_margin": 0.8825,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.2725,
+   "nm": 0.04
+  },
+  {
+   "ai_nominal": 0.2475,
+   "ai_margin": 0.2225,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.44,
+   "nm": 0.0825
+  },
+  {
+   "ai_nominal": 0.335,
+   "ai_margin": 0.39,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.0175,
+   "nm": 0.0225
+  },
+  {
+   "ai_nominal": 0.2425,
+   "ai_margin": 0.365,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.5525,
+   "nm": 0.3025
+  },
+  {
+   "ai_nominal": 0.5275,
+   "ai_margin": 0.99,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.7925,
+   "nm": 0.0925
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 1.0
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 1.0
+  },
+  {
+   "ai_nominal": 0.715,
+   "ai_margin": 0.4075,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.405,
+   "nm": 0.0
+  },
+  {
+   "ai_nominal": 0.2925,
+   "ai_margin": 0.6875,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.4875,
+   "nm": 0.495
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.9925,
+   "nm": 0.8975
+  },
+  {
+   "ai_nominal": 0.2225,
+   "ai_margin": 0.2775,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.2775,
+   "nm": 0.025
+  },
+  {
+   "ai_nominal": 0.61,
+   "ai_margin": 0.6,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.68,
+   "nm": 0.6
+  },
+  {
+   "ai_nominal": 0.025,
+   "ai_margin": 0.1925,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.185,
+   "nm": 0.0125
+  },
+  {
+   "ai_nominal": 0.34,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.1875
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.97,
+   "nm": 1.0
+  },
+  {
+   "ai_nominal": 0.46,
+   "ai_margin": 0.46,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.18,
+   "nm": 0.0825
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 1.0
+  },
+  {
+   "ai_nominal": 0.1625,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.2675
+  },
+  {
+   "ai_nominal": 0.9025,
+   "ai_margin": 0.9575,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.7,
+   "nm": 0.9775
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.465
+  },
+  {
+   "ai_nominal": 0.05,
+   "ai_margin": 0.255,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.94
+  },
+  {
+   "ai_nominal": 0.3425,
+   "ai_margin": 0.8375,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.5875,
+   "nm": 0.1725
+  },
+  {
+   "ai_nominal": 0.44,
+   "ai_margin": 0.6675,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.5675,
+   "nm": 0.6725
+  },
+  {
+   "ai_nominal": 0.985,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 1.0
+  },
+  {
+   "ai_nominal": 0.4525,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.7925,
+   "nm": 0.2
+  },
+  {
+   "ai_nominal": 0.09,
+   "ai_margin": 0.6075,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.575,
+   "nm": 0.145
+  },
+  {
+   "ai_nominal": 0.1425,
+   "ai_margin": 0.14,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.255,
+   "nm": 0.24
+  },
+  {
+   "ai_nominal": 0.49,
+   "ai_margin": 0.9175,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.7175,
+   "nm": 0.34
+  },
+  {
+   "ai_nominal": 0.08,
+   "ai_margin": 0.1825,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.17,
+   "nm": 0.1325
+  },
+  {
+   "ai_nominal": 0.9975,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.6375,
+   "nm": 0.02
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.865
+  },
+  {
+   "ai_nominal": 0.3475,
+   "ai_margin": 0.905,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.6575,
+   "nm": 1.0
+  },
+  {
+   "ai_nominal": 0.1425,
+   "ai_margin": 0.175,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.865,
+   "nm": 0.0
+  },
+  {
+   "ai_nominal": 0.1525,
+   "ai_margin": 0.995,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.855,
+   "nm": 0.005
+  },
+  {
+   "ai_nominal": 0.17,
+   "ai_margin": 0.2775,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.6425,
+   "nm": 0.42
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.95,
+   "nm": 1.0
+  },
+  {
+   "ai_nominal": 0.5125,
+   "ai_margin": 0.9025,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.6825,
+   "nm": 0.4075
+  },
+  {
+   "ai_nominal": 0.1125,
+   "ai_margin": 0.5825,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.9225,
+   "nm": 0.5475
+  },
+  {
+   "ai_nominal": 0.215,
+   "ai_margin": 0.76,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.3575,
+   "nm": 0.085
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 0.5125,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.5825
+  },
+  {
+   "ai_nominal": 0.0675,
+   "ai_margin": 0.1625,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.18,
+   "nm": 0.275
+  },
+  {
+   "ai_nominal": 0.835,
+   "ai_margin": 0.6125,
+   "margin_level": 1,
+   "ai_margin_sims": 63,
+   "de": 0.2775,
+   "nm": 0.8775
+  },
+  {
+   "ai_nominal": 0.0725,
+   "ai_margin": 0.7575,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.975,
+   "nm": 0.0125
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.99,
+   "nm": 0.945
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 1.0,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 1.0,
+   "nm": 0.9875
+  },
+  {
+   "ai_nominal": 0.1575,
+   "ai_margin": 0.3125,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.1175,
+   "nm": 0.0125
+  },
+  {
+   "ai_nominal": 1.0,
+   "ai_margin": 0.9975,
+   "margin_level": 2,
+   "ai_margin_sims": 63,
+   "de": 0.835,
+   "nm": 0.675
+  }
+ ]
+}

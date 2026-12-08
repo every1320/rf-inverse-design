@@ -1,0 +1,5 @@
+-r requirements.txt
+torch>=2.2          # training only (CPU build is enough)
+scikit-rf>=1.0      # simulator cross-check (E01)
+matplotlib>=3.8     # figures
+pytest>=8         # tests

@@ -1,0 +1,91 @@
+{
+ "line": [
+  {
+   "w_mm": 0.1,
+   "z0_1GHz": 112.51116071509279,
+   "z0_40GHz": 113.72278797582005,
+   "max_eps_eff_err_pct": 0.0,
+   "max_z0_err_pct": 6.800486840319309e-08
+  },
+  {
+   "w_mm": 0.25,
+   "z0_1GHz": 77.53260200165313,
+   "z0_40GHz": 78.64394665339309,
+   "max_eps_eff_err_pct": 0.0,
+   "max_z0_err_pct": 6.800486840319309e-08
+  },
+  {
+   "w_mm": 0.55,
+   "z0_1GHz": 50.34208897139974,
+   "z0_40GHz": 51.141705417180894,
+   "max_eps_eff_err_pct": 2.220446049250313e-14,
+   "max_z0_err_pct": 6.80048461987326e-08
+  },
+  {
+   "w_mm": 1.0,
+   "z0_1GHz": 33.66841233919883,
+   "z0_40GHz": 34.328903470341146,
+   "max_eps_eff_err_pct": 2.220446049250313e-14,
+   "max_z0_err_pct": 6.800486840319309e-08
+  },
+  {
+   "w_mm": 2.5,
+   "z0_1GHz": 16.334473843296145,
+   "z0_40GHz": 16.805833797470818,
+   "max_eps_eff_err_pct": 0.0,
+   "max_z0_err_pct": 6.800486840319309e-08
+  }
+ ],
+ "networks": [
+  {
+   "topology": "match_lc_lp",
+   "lossless": true,
+   "max_abs_err_db": 1.4210854715202004e-14
+  },
+  {
+   "topology": "match_lc_lp",
+   "lossless": false,
+   "max_abs_err_db": 1.0658141036401503e-14
+  },
+  {
+   "topology": "match_lc_hp",
+   "lossless": true,
+   "max_abs_err_db": 3.907985046680551e-14
+  },
+  {
+   "topology": "match_lc_hp",
+   "lossless": false,
+   "max_abs_err_db": 1.0658141036401503e-14
+  },
+  {
+   "topology": "match_ms_stub",
+   "lossless": true,
+   "max_abs_err_db": 3.214708499399421e-08
+  },
+  {
+   "topology": "match_ms_stub",
+   "lossless": false,
+   "max_abs_err_db": 0.06451612118449646
+  },
+  {
+   "topology": "filter_lc_bp3",
+   "lossless": true,
+   "max_abs_err_db": 1.9895196601282805e-13
+  },
+  {
+   "topology": "filter_lc_bp3",
+   "lossless": false,
+   "max_abs_err_db": 1.2967404927621828e-13
+  },
+  {
+   "topology": "filter_ms_stub3",
+   "lossless": true,
+   "max_abs_err_db": 1.447655314734675e-06
+  },
+  {
+   "topology": "filter_ms_stub3",
+   "lossless": false,
+   "max_abs_err_db": 0.12335796881482253
+  }
+ ]
+}
